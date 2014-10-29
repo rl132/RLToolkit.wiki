@@ -22,6 +22,7 @@ The goal of the RLToolkit is to have an easy to use "helper" toolkit for impleme
 
 ## Extension(s):
 * BitmapAssert 
+* ColorExtension
 
 ## ToDo list / Wishlist / Idea (none are sure to be added and in what order):
 * Add a P4 Wrapper
@@ -33,4 +34,3 @@ The goal of the RLToolkit is to have an easy to use "helper" toolkit for impleme
 * Add a Binary Reader module
 * Add a Packing module (Zip, rar, etc?)
 * Add more features to the Texture Module like get single channel, convert to grayscale, etc
-* Make an extension helper and put all our generic extensions in there
