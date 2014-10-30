@@ -6,8 +6,8 @@
 The goal of the RLToolkit is to have an easy to use "helper" toolkit for implementing some similar functionalities over and over again.
 
 ## Module(s):
-* Configuration Manager
-* Command Runner
+* [Configuration Manager](https://github.com/rl132/RLToolkit/wiki/Module_CfgManager)
+* [Command Runner](https://github.com/rl132/RLToolkit/wiki/Module_CmdRunner)
 * File Handler
 * Ini Parser
 * MD5 H0elper
