@@ -4,6 +4,7 @@
 
 ## Module purpose:
 
+This module allows the user to easily call a command prompt with parameters, and the output can be fetched with the default OutputHandler(s) provided or the user may implement their own. The OutputHandler(s) all implement the interface IOutputHandler, which allows the creation of custom handlers for your need. Both the output and error can be fetched through the interface.<br>
 
 
 ## Example usage:
