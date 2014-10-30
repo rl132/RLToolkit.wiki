@@ -27,7 +27,6 @@ The goal of the RLToolkit is to have an easy to use "helper" toolkit for impleme
 ## ToDo list / Wishlist / Idea (none are sure to be added and in what order):
 * Add a P4 Wrapper
 * Add a SVN Wrapper
-* Add a handler for XML files in the cfgManager
 * Add a MailSystem module
 * Add a ObjLoader module (to use with OpenTK)
 * Figure out how to use nDubster to fake a SMTP Server for the MailSystem Module
