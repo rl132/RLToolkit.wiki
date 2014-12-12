@@ -10,7 +10,7 @@ The goal of the RLToolkit is to have an easy to use "helper" toolkit for impleme
 * [Command Runner](https://github.com/rl132/RLToolkit/wiki/Module_CmdRunner)
 * [File Handler](https://github.com/rl132/RLToolkit/wiki/Module_FileHandler)
 * [Ini Parser](https://github.com/rl132/RLToolkit/wiki/Module_IniParser)
-* MD5 H0elper
+* [MD5 Helper](https://github.com/rl132/RLToolkit/wiki/Module_MD5Helper)
 * OS Detector
 * String Crypt
 * Texture Handler
