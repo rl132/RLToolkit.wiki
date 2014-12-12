@@ -31,8 +31,8 @@ The goal of the RLToolkit is to have an easy to use "helper" toolkit for impleme
 * DynamicRow
 
 ## FAQ:
-Q: I'm trying to run the unit tests and i get some odd failures...
-A: Make sure you run with nUnit 2.6.3 (other version are not 100% sure to work) in x86. 
+Q: I'm trying to run the unit tests and i get some odd failures...<br>
+A: Make sure you run with nUnit 2.6.3 (other version are not 100% sure to work) in x86. <br>
 
 ## ToDo list / Wishlist / Idea (none are sure to be added and in what order):
 * Add a P4 Wrapper
