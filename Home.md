@@ -45,3 +45,4 @@ A: Make sure you run with nUnit 2.6.3 (other version are not 100% sure to work) 
 * Add more features to the Texture Module like get single channel, convert to grayscale, etc
 * Add a 'Facotry' pattern for the logger layer, in order to instantiate with a different logging layer system if needed.
 * Add events for the dynamic controls widgets
+* Make a generic plugin system
