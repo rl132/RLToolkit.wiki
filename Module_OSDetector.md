@@ -10,20 +10,22 @@ This module allows the user to easily find out which OS the user is using. If th
 
 Finding which OS is used:
 
-`string myOs;`<br>
-`OsDetector.OsSelection selectedOS = OsDetector.DetectOs();`<br>
-`if (selectedOS == OsDetector.OsSelection.Windows)`<br>
-`{`<br>
-`  myOs = "Windows";`<br>
-`}`<br>
-`else if (selectedOS == OsDetector.OsSelection.Unix)`<br>
-`{`<br>
-`  myOs = "Unix/Linux";`<br>
-`}`<br>
-`else`<br>
-`{`<br>
-`  myOs = "Unknown";`<br>
-`}`<br>
+```
+string myOs;
+OsDetector.OsSelection selectedOS = OsDetector.DetectOs();
+if (selectedOS == OsDetector.OsSelection.Windows)
+{
+  myOs = "Windows";
+}
+else if (selectedOS == OsDetector.OsSelection.Unix)
+{
+  myOs = "Unix/Linux";
+}
+else
+{
+  myOs = "Unknown";
+}
+```
 
 ## Special Notes:
 * none
