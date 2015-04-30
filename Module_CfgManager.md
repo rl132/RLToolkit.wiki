@@ -11,34 +11,46 @@ This module allows the user to easily add a configuration/preference system to t
 
 Using the CfgManager with the default ConfigSystem (NullConfigSystem). Note that the NullConfigSystem is an implementation that will not save nor reload anything.
 
-`string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "file.cfg");`<br>
-`CfgManager mgr = new CfgManager(filePath , TypeOf(NullConfigSystem));`<br>
-`mgr.ReadConfig();`
+```
+string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "file.cfg");
+CfgManager mgr = new CfgManager(filePath , TypeOf(NullConfigSystem));
+mgr.ReadConfig();
+```
 
 Using the CfgManager with the XmlConfigSystem implementation. 
 
-`string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "file.cfg");`<br>
-`CfgManager mgr = new CfgManager(filePath , TypeOf(XmlConfigSystem));`<br>
-`mgr.ReadConfig();`
+```
+string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "file.cfg");
+CfgManager mgr = new CfgManager(filePath , TypeOf(XmlConfigSystem));
+mgr.ReadConfig();
+```
 
 In order to access the read value, simply call the method GetValue.
 
-`string value = mgr.GetValue("myVariable");`
+```
+string value = mgr.GetValue("myVariable");
+```
 
 In the same scope of idea, one can set a variable value using the SetValue method. Note that this will overwrite the variable value if there was something previously set.
 
-`mgr.SetValue("myVariable", "myValue");`
+```
+mgr.SetValue("myVariable", "myValue");
+```
 
 Also, it's possible to remove the value for a variable with the method RemoveVariable.
 
-`mgr.RemoveVariable("myVariable");`
+```
+mgr.RemoveVariable("myVariable");
+```
 
 In order to write the content of the dictionary, just use the WriteConfig method. Note that a previously ConfigSystem must be selected before using this method.
 
-`string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "file.cfg");`<br>
-`CfgManager mgr = new CfgManager(filePath , TypeOf(XmlConfigSystem));`<br>
-`// Insert your SetValue here`<br>
-`mgr.WriteConfig();`
+```
+string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "file.cfg");
+CfgManager mgr = new CfgManager(filePath , TypeOf(XmlConfigSystem));
+// Insert your SetValue here
+mgr.WriteConfig();
+```
 
 ### Currently available ConfigSystem(s):
 * NullConfigSystem (Default, does nothing)
